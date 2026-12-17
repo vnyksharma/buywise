@@ -1,0 +1,76 @@
+
+BUYWISE AI - LAPTOP BUYING GUIDE
+
+1. RAM REQUIREMENTS
+
+8GB RAM:
+Suitable for basic browsing, office work, online classes and light multitasking.
+
+16GB RAM:
+Recommended for programming, software development, multitasking, running code editors, databases and moderate workloads.
+
+32GB RAM:
+Useful for heavy multitasking, virtual machines, large software projects, professional video editing and demanding workloads.
+
+2. PROCESSORS
+
+Intel Core:
+Intel Core processors are used in laptops for everyday computing, programming, productivity and demanding workloads. Actual performance depends on the processor generation and model.
+
+AMD Ryzen:
+AMD Ryzen processors are used in laptops for everyday computing, programming, productivity and demanding workloads. Actual performance depends on the processor generation and model.
+
+Important:
+Processor names alone are insufficient for comparing performance. Check the exact model, generation, power limits and benchmarks.
+
+3. STORAGE
+
+256GB SSD:
+Suitable for basic users with limited software and file storage needs.
+
+512GB SSD:
+A practical choice for students, programming and everyday multitasking.
+
+1TB SSD:
+Useful for users who store large projects, games, videos and professional files.
+
+SSD storage is generally faster than traditional HDD storage.
+
+4. DISPLAY
+
+Full HD (1920 x 1080):
+A common resolution suitable for everyday use, programming and entertainment.
+
+IPS:
+IPS panels generally offer better viewing angles and more consistent colours than basic TN panels.
+
+Refresh rate:
+60Hz is sufficient for general productivity. Higher refresh rates can provide smoother motion.
+
+5. LAPTOP REQUIREMENTS FOR STUDENTS
+
+For programming:
+16GB RAM and a 512GB SSD are a practical starting point.
+
+For web development:
+A modern processor, 16GB RAM and SSD storage provide a comfortable development environment.
+
+For machine learning:
+Requirements depend on model size and workload. GPU memory and system RAM can become important.
+
+For gaming:
+Consider a dedicated GPU, cooling system, display refresh rate and power limits.
+
+6. LAPTOP BUYING CHECKLIST
+
+- Check the exact processor model.
+- Prefer sufficient RAM for your workload.
+- Check SSD capacity and upgrade options.
+- Compare display quality.
+- Check battery capacity and real-world battery life.
+- Check keyboard and build quality.
+- Verify warranty and service availability.
+- Compare actual prices before purchasing.
+
+IMPORTANT:
+These are general buying guidelines. Actual performance and suitability depend on the exact laptop configuration and workload.
